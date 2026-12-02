@@ -1,0 +1,10 @@
+﻿{
+  "name": "asynfile",
+  "version": "1.0.0",
+  "description": "Node.js experiment: asynFile.js",
+  "main": "asynFile.js",
+  "type": "module",
+  "scripts": {
+    "start": "node asynFile.js"
+  }
+}
